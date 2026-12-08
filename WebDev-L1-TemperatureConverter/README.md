@@ -53,5 +53,5 @@ WebDev-L1-TemperatureConverter/
 
 Archana Nayini
 
-- GitHub: https://github.com/nayiniarchana31
-- LinkedIn: https://www.linkedin.com/in/archananayini3103/
+- GitHub: https://github.com/amgothroja76/
+- LinkedIn: https://www.linkedin.com/in/roja-amgoth-495592375?utm_source=share_via&utm_content=profile&utm_medium=member_android}
